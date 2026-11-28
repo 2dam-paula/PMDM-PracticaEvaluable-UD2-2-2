@@ -67,8 +67,6 @@ class CajaFuerteActivity : AppCompatActivity() {
         }
 
         binding.btnVolver.setOnClickListener {
-            val intent = Intent(this, MainActivity::class.java)
-            startActivity(intent)
             finish()
         }
 

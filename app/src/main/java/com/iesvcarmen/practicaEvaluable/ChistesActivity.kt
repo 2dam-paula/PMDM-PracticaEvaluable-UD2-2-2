@@ -106,10 +106,6 @@ class ChistesActivity : AppCompatActivity(), TextToSpeech.OnInitListener {
 
         // Ajustamos tono y velocidad según el RadioButton elegido en Configuración
         when (tipoVoz) {
-            "ARDILLA" -> {
-                tts?.setPitch(1.6f)
-                tts?.setSpeechRate(1.3f)
-            }
             "GRAVE" -> {
                 tts?.setPitch(0.6f)
                 tts?.setSpeechRate(0.9f)

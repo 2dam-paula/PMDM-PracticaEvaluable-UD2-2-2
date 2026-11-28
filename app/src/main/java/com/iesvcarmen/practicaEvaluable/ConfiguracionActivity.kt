@@ -91,6 +91,9 @@ class ConfiguracionActivity : AppCompatActivity() {
 
         // 3. Acción al pulsar Guardar
         btnGuardar.setOnClickListener {
+            dpFechaNacimiento.clearFocus()
+
+
             val nombre = etNombre.text.toString().trim()
             val telefono = etTelefono.text.toString().trim()
             val url = etUrl.text.toString().trim()
